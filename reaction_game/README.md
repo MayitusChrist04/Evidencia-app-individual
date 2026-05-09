@@ -1,17 +1,7 @@
-# reaction_game
+## Evidencia individual Taller de Desarrollo de Apps
+Autor: Mario Tapia Escamilla
+Matrícula: A01067591
 
-A new Flutter project.
+En este repositorio se encuentra la app reaction_game como evidencia para que se tome en cuenta la entrega en equipo para el taller.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+La app es un minijuego en el que el usuario debe de presionar un punto que se encuentra de manera aleatoria en la pantalla, cada vez que lo presiona un contador sube y el punto cambia de posición. El objetivo es lograr la mayor puntuación posible en un minuto. 
